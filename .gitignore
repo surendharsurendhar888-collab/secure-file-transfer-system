@@ -10,3 +10,4 @@ env/
 .zenflow/
 database/*.db
 *.sqlite3
+*.key
