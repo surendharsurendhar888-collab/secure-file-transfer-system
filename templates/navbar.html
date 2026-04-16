@@ -1,0 +1,12 @@
+<nav class="navbar">
+  <h1>🔒 Secure File Transfer</h1>
+  {% if session['username'] %}
+  <ul>
+    <li><a href="/dashboard">Dashboard</a></li>
+    {% if session['role']=='admin' %}
+      <li><a href="/admin">Admin</a></li>
+    {% endif %}
+    <li><a href="/logout">Logout</a></li>
+  </ul>
+  {% endif %}
+</nav>

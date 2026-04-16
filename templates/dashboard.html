@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Welcome, {{ session['username'] }} 👋</h2>
+
+<form method="POST" enctype="multipart/form-data" class="upload-form">
+  <input type="file" name="file" required>
+  <button type="submit">Upload & Encrypt</button>
+</form>
+
+<h3>Your Uploaded Files</h3>
+
+<div class="file-list">
+  {% for file in files %}
+    <div class="file-card">
+      <span>{{ file['filename'] }}</span>
+      <a href="/download/{{ file['filename'] }}" class="btn">Download</a>
+    </div>
+  {% else %}
+    <p>No files yet.</p>
+  {% endfor %}
+</div>
+
+{% endblock %}
