@@ -9,5 +9,8 @@ env/
 .zencoder/
 .zenflow/
 database/*.db
+*.db
 *.sqlite3
 *.key
+static/uploads/
+static/decrypted_*
